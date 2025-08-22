@@ -51,11 +51,10 @@ Investir em notebooks é uma estratégia fundamental para **melhorar a qualidade
 ### Exemplos de Notebooks Reais
 
 #### Lenovo ThinkPad E14 Gen 3
-![Lenovo ThinkPad E14](https://www.lenovo.com/medias/lenovo-laptop-thinkpad-e14-gen-3.png?context=bWFzdGVyfHJvb3R8MTc0OTU1fGltYWdlL3BuZ3xoMDAvaDAwLzk5OTkxNzQxNDM0MDQucG5nfDAxYmMyNjgyM2M5OGZhYjYyOGFhMjZhZjVjMmUwZTcwM2U3YjA3YjM1ZGIyNTZlNTZjNzI1YjM2YzU1M2FmMmE)
+![Lenovo ThinkPad E14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTReKPuT54Q2Ia2dU82ai5tszQm-15Hy7_rn1nV5UtR1UiWPFVCsD9rld2o&s=10)
 
 #### Dell Latitude 3420 Education
-![Dell Latitude 3420](https://i.dell.com/is/image/DellContent/content/dam/global-site-design/product_images/dell-client-products/notebooks/latitude/latitude-3420/media-gallery/latitude-3420-gallery-1.png)
-
+![Dell Latitude 3420](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSljc-5Het2xXOk-3bS0kq21ojaupmaQx0gTVc2-qLyACcczmIv3uRNbqLd&s=10)
 ---
 
 ## 5. Orçamento Estimado
